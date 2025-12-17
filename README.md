@@ -1,3 +1,32 @@
+# Hotel Booking Angular Basic System
+
+## How to run the application
+
+1. Make sure Node.js and Angular CLI are installed
+2. Open command prompt in the project folder
+3. Install dependencies:
+4. Start the Angular development server:
+5. Open browser and go to: [http://localhost:4200](http://localhost:4200)
+
+## Design Decisions
+
+- Used **Standalone Components** (Angular 17+) instead of NgModule to simplify project structure
+- Used **Bootstrap** for responsive design and styling
+- Created separate components:
+- `RoomListComponent` → displays all rooms
+- `RoomCardComponent` → individual room card
+- `BookingModalComponent` → modal for booking
+- Used **Reactive Forms** for the booking form
+- Used **RoomService** with RxJS `of()` for mock API data
+
+## Assumptions
+
+- Room data is mocked and stored in local service
+- Booking updates availability only in local state (no real backend)
+- Only basic form validation is included (required fields)
+
+-----
+
 # HotelBooking
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
@@ -58,32 +87,3 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
 
-
------
-
-# Hotel Booking Angular Basic System
-
-## How to run the application
-
-1. Make sure Node.js and Angular CLI are installed
-2. Open command prompt in the project folder
-3. Install dependencies:
-4. Start the Angular development server:
-5. Open browser and go to: [http://localhost:4200](http://localhost:4200)
-
-## Design Decisions
-
-- Used **Standalone Components** (Angular 17+) instead of NgModule to simplify project structure
-- Used **Bootstrap** for responsive design and styling
-- Created separate components:
-- `RoomListComponent` → displays all rooms
-- `RoomCardComponent` → individual room card
-- `BookingModalComponent` → modal for booking
-- Used **Reactive Forms** for the booking form
-- Used **RoomService** with RxJS `of()` for mock API data
-
-## Assumptions
-
-- Room data is mocked and stored in local service
-- Booking updates availability only in local state (no real backend)
-- Only basic form validation is included (required fields)
