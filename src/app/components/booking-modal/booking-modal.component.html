@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Softinn Project</title>
+</head>
+<body>
+
+<style>
+    .confirm-btn {
+      background-color: #333A56;
+      border-color: #333A56;
+    }
+
+    .confirm-btn:hover {
+      background-color: #2b3048;
+      border-color: #2b3048;
+    }
+    
+    .modal-header {
+      background-color: #333A56;   
+      color: #ffffff;              
+    }
+
+</style>
+    
+<div class="modal d-block bg-dark bg-opacity-50">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form [formGroup]="bookingForm" (ngSubmit)="submit()">
+
+        <div class="modal-header">
+          <h5 class="modal-title">Book Room {{ room.name }}</h5>
+          <button type="button" class="btn-close" (click)="close.emit()"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="mb-2">
+            <label>Guest Name</label>
+            <input class="form-control" formControlName="guestName">
+          </div>
+
+          <div class="mb-2">
+            <label>Check-in Date</label>
+            <input type="date" class="form-control" formControlName="checkIn">
+          </div>
+
+          <div>
+            <label>Check-out Date</label>
+            <input type="date" class="form-control" formControlName="checkOut">
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" (click)="close.emit()">
+          Cancel
+        </button>
+
+        <button type="submit" class="btn btn-success confirm-btn">
+          Confirm Booking
+        </button>
+
+        </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+</body>
+</html>

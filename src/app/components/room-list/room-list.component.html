@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <div class="row g-3">
+    <div class="col-md-4 col-sm-6" *ngFor="let room of rooms">
+      <app-room-card
+        [room]="room"
+        (book)="openBooking(room)">
+      </app-room-card>
+    </div>
+  </div>
+</div>
+
+<app-booking-modal
+  *ngIf="selectedRoom"
+  [room]="selectedRoom"
+  (close)="closeModal()">
+</app-booking-modal>

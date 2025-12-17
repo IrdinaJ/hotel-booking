@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Softinn Project</title>
+</head>
+<body>
+
+<style>
+    button {
+  background-color: #333A56;
+}
+</style>
+    
+<div class="card h-100 shadow-sm">
+  <div class="card-body">
+    <h5 class="card-title">Room {{ room.name }}</h5>
+    <p>Type: {{ room.type }}</p>
+    <p>Price: RM {{ room.price }}</p>
+
+    <span
+      class="badge"
+      [class.bg-success]="room.available"
+      [class.bg-danger]="!room.available">
+      {{ room.available ? 'Available' : 'Booked' }}
+    </span>
+
+    <button
+      class="btn btn-primary w-100 mt-3"
+      [disabled]="!room.available"
+      (click)="book.emit()">
+      Book
+    </button>
+  </div>
+</div>
+    
+</body>
+</html>
